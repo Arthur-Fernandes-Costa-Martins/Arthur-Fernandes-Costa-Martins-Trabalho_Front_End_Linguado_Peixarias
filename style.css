@@ -1,0 +1,483 @@
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: #333;
+            line-height: 1.6;
+            
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+#logo{
+width: 100%;
+height: 6.5vh;
+background-color: #1a202c;
+display: flex;
+
+justify-content: center;
+gap: 20vh;
+color: white;
+}
+
+.contato{
+    position: relative;  
+    top: 2vh;
+    left: 40vh;
+}
+
+.produtos{
+    position: relative;  
+    top: 2vh;
+    left: 40vh;
+}
+
+.pedidos{
+    position: relative;  
+    top: 2vh;
+    left: 40vh;
+}
+
+.conta{
+    position: relative;
+    top: 2vh;
+    left: 40vh;
+}
+
+.baleia{
+    position: absolute;
+    left: 10%;
+    top: 8vh;
+}
+
+.textologo{
+    color:rgb(70, 96, 153);
+    position: absolute;
+    left: 12%;
+    top: 12.9%;
+}
+
+#areapreta1{
+    width: 80%;
+    height: 35vh;
+    background-color: rgb(193, 201, 239);
+    position: absolute;
+    left: 10%;
+    top: 25%;
+}
+
+.fresco{
+    color: black;
+    position: absolute;
+    top: 14%;
+    left: 4%;
+}
+
+.text1{
+    color: black;
+    position: absolute;
+    top: 26%;
+    left: 4%;
+}
+
+.compre{
+    color: white;
+    font-size: 18px;
+    background: none;
+    padding: 12px 27px;
+    display: inline-block;
+    position: relative;
+    border-radius: 100px;
+    background-color: rgb(70, 96, 153);
+    margin-left: 4%;
+    top: 44%;
+    cursor: pointer;
+    
+}
+
+.text2{
+    color: black;
+    position: absolute;
+    top: 80%;
+    left: 4%;
+}
+
+.svg1{
+    position: absolute;
+    width: 4%;
+    left: 25.5%;
+    top: 25vh;
+}
+
+.text3{
+    color: black;
+    position: absolute;
+    top: 80%;
+    left: 32%;
+}
+
+.cupom{
+    position: absolute;
+    width: 6%;
+    left: 58%;
+    top: 26.4vh;
+}
+
+.btncupom{
+    color: white;
+    font-size: 18px;
+    background: none;
+    padding: 12px 27px;
+    display: inline-block;
+    position: relative;
+    border-radius: 0px;
+    background-color: rgb(70, 96, 153);
+    margin-left: 65%;
+    top: 60%;
+    cursor: pointer;
+}
+
+.text4{
+    color: rgb(70, 96, 153);
+    position: absolute;
+    bottom: 25%;
+    left: 35vh;
+}
+
+
+
+#pagina1{
+    background-color: rgb(108, 219, 214);
+    height: 80vh;
+}
+
+#peixes{
+  background-color: rgb(108, 219, 214);
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+}
+
+.pagina1 {
+    background-color: rgb(108, 219, 214);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-left: 60vh;
+}
+
+.cards{
+  width:100%;
+  max-width:1200px;
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:32px;
+  
+}
+
+.card{
+  background:rgb(122, 163, 251);
+  border-radius:8px;
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  margin-top: 80vh;
+}
+
+.card-img{
+  width:100%;
+  aspect-ratio:1/1;
+  background-size:cover;
+  background-position:center;
+  border-radius:6px;
+  
+}
+
+.card p{
+  font-size:14px;
+  text-align:center;
+  color:#000;
+}
+
+.btn{
+  background:#ff1717;
+  color:#fff;
+  text-decoration:none;
+  padding:10px 22px;
+  border-radius:999px;
+  font-size:14px;
+  display:inline-block;
+}
+
+
+.text5{
+    color: rgb(70, 96, 153);
+    position: absolute;
+    bottom: 15%;
+    left: 78vh;
+}
+
+.btnMostrar{
+    color: white;
+    font-size: 18px;
+    background: none;
+    padding: 12px 27px;
+    display: inline-block;
+    position: relative;
+    border-radius: 100px;
+    background-color: rgb(70, 96, 153);
+    margin-left: 90vh;
+    top: 2vh;
+    cursor: pointer;
+}
+
+.btnMostrar:hover {
+    background-color: rgb(50, 70, 120);
+    transform: translateY(-2px);
+}
+
+.btn:hover {
+    background-color: rgb(50, 70, 120);
+    transform: translateY(-2px);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.btncupom:hover {
+    background-color: rgb(50, 70, 120);
+    transform: translateY(-2px);
+}
+
+.compre:hover {
+    background-color: rgb(50, 70, 120);
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: #1a202c;
+    color: #e2e8f0;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+    margin-top: auto;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .footer-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    footer {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    footer {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .footer-column {
+        align-items: flex-start;
+        text-align: left;
+    }
+}
+
+.footer-column h4 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.footer-column p, .footer-column li a {
+    font-size: 0.875rem;
+    line-height: 1.625;
+    margin-bottom: 1rem;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.footer-column li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+    color: inherit;
+    text-decoration: none;
+    transition-property: color;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-column a:hover {
+    color: #60a5fa;
+}
+
+@media (min-width: 550px) and (max-width: 1099px) {
+    #logo {
+        padding: 10px 20px;
+        justify-content: space-between;
+    }
+
+    .nav-link {
+        padding: 10px 15px;
+        margin: 0 5px;
+    }
+
+    .pagina1 {
+        padding: 40px;
+    }
+
+    .baleia {
+        display: block;
+        position: absolute;
+        left: 5%;
+        top: 8vh;
+        width: 150px;
+        height: auto;
+    }
+
+    .textologo {
+        position: absolute;
+        left: calc(5% + 160px);
+        top: 12vh;
+        font-size: 2.2em;
+        text-align: left;
+    }
+
+    .area-destaque {
+        width: 80%;
+        margin-top: 150px;
+        padding: 30px;
+        position: relative;
+        display: block;
+    }
+    .area-destaque .fresco, .area-destaque .text1, .area-destaque .compre {
+        position: static;
+        text-align: left;
+        margin-left: 0;
+    }
+    .area-destaque .fresco { font-size: 2.5em; }
+    .area-destaque .text1 { font-size: 1.1em; }
+
+    .text2 {
+        position: absolute;
+        top: 60%;
+        left: 4%;
+        font-size: 1.1em;
+    }
+    .svg1 {
+        display: block;
+        position: absolute;
+        width: 60px;
+        left: 25%;
+        top: 55%;
+    }
+    .text3 {
+        position: absolute;
+        top: 60%;
+        left: 35%;
+        font-size: 1.1em;
+    }
+    .cupom {
+        display: block;
+        position: absolute;
+        width: 70px;
+        left: 55%;
+        top: 54%;
+    }
+    .btn-cupom {
+        position: absolute;
+        top: 60%;
+        left: 65%;
+        font-size: 1.1em;
+    }
+
+    .text4 {
+        font-size: 1.1em;
+        margin-top: 60px;
+        padding: 0 20px;
+    }
+
+    .text5 {
+        font-size: 2em;
+        margin-top: 60px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        max-width: 700px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+    .card p {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 550px) and (max-width: 1099px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    footer {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+@media (min-width: 550px) {
+    .footer-column {
+        align-items: flex-start;
+        text-align: left;
+    }
+}
